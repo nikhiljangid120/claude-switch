@@ -1,0 +1,16 @@
+{
+  "name": "claude-switch",
+  "version": "0.1.0",
+  "description": "Zero-dependency local profile switcher for Claude Code and Claude Desktop accounts.",
+  "type": "module",
+  "bin": {
+    "claude-switch": "./bin/claude-switch.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node ./test/smoke.test.mjs"
+  },
+  "license": "MIT"
+}
